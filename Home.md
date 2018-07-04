@@ -6,4 +6,4 @@ Usage:
 
 `var address = service.GetAddress("11742");`
 
-![](https://ibb.co/g3OKCJ)
+![Sample](https://ibb.co/g3OKCJ)
